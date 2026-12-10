@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Masse & Volume",
+  "description": "Laboratoire virtuel de physique-chimie pour mesurer la masse et le volume de cylindres de PVC, aluminium, cuivre et bois sur trois tailles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
